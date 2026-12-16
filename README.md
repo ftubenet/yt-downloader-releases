@@ -1,49 +1,26 @@
-# YT Downloader — Official Public Releases
+# YT Downloader — Official Public Releases (Windows · macOS · Android)
 
-Fast, portable Windows desktop **All-in-One Video Downloader** supporting **YouTube, Facebook, Instagram, TikTok, X (Twitter), Threads, Bilibili, Douyin, VK, OK.ru & 1,000+ yt-dlp sites** — built with Rust, Tauri v2, bundled `yt-dlp`, and **In-App Multi-Site Browser Login**.
+Fast, All-in-One **YouTube & 1,000+ Sites Video Downloader** for **Windows**, **macOS (Apple Silicon M1–M4 & Intel)**, and **Android** — with **In-App Multi-Site Browser Login** (YouTube, Facebook, Instagram, TikTok, X, Threads, Bilibili, Douyin, VK, OK.ru + Custom URL).
 
-- **Official Website, Supported Sites & SHA-256 Verifier:** https://yt-dl-c3ec1.web.app
-- **Direct Latest Download (Windows x64 Portable):** https://github.com/ftubenet/yt-downloader-releases/releases/latest/download/YT-Downloader.exe
+- **Official Website, Supported Sites & Online SHA-256 Verifier:** https://yt-dl-c3ec1.web.app
 - **All Releases:** https://github.com/ftubenet/yt-downloader-releases/releases
 
 ---
 
-## Supported Sites & Cookies (Browser Login ဝင်ထားရင် ပိုကောင်းပါတယ်)
+## Direct Latest Downloads (`v1.2.0`)
 
-| Site | What You Can Download | Cookies / Login |
-| --- | --- | --- |
-| **YouTube** | 4K/1080p, Shorts, Playlists, @Channels, MP3, Subtitles | 🟡 Recommended (1080p+ & Bot Check) |
-| **Facebook** | Public Videos, Reels, Watch, Group/Private | 🟡 Recommended (Private & Reels) |
-| **Instagram** | Reels, Posts, Carousels, Stories, Highlights | 🔴 Required (Mostly) |
-| **TikTok** | No-Watermark Videos, @Profiles, Slideshows | 🟢 Optional (Login helps Profiles) |
-| **X (Twitter)** | Videos, GIFs, Spaces | 🟢 Optional (18+ / Private) |
-| **Threads** | Videos & Media Posts | 🟡 Recommended (Instagram session) |
-| **Bilibili** | 1080p / 4K, Multi-part, Bangumi | 🟡 Recommended (Unlocks 1080p/4K) |
-| **Douyin (抖音)** | Short Videos & HD Clips | 🟡 Recommended (Anti-bot bypass) |
-| **VK / OK.ru** | Videos, Clips, Movies, Series, Live VODs | 🟢 Optional (Private/Restricted) |
-| **Reddit, Vimeo, Twitch, SoundCloud, Pinterest, Kick, Rumble + 1,000+ more** | Videos, Clips, Audio | 🟢 Public OK (Custom Login supported) |
+| Platform | Direct Download | Size | SHA-256 |
+| --- | --- | --- | --- |
+| **Windows 10/11 (x64 Portable)** | [YT-Downloader.exe](https://github.com/ftubenet/yt-downloader-releases/releases/latest/download/YT-Downloader.exe) | 34.43 MB | `5EFA38981F25BB8D53D564CE79370B11E2CED4D39DCAB7B6DD799FEDAF67FD1B` |
+| **macOS Apple Silicon (M1–M4)** | [YT-Downloader-macOS-AppleSilicon-arm64.dmg](https://github.com/ftubenet/yt-downloader-releases/releases/latest/download/YT-Downloader-macOS-AppleSilicon-arm64.dmg) | 39.80 MB | `E754BDAB039F5B098E726A8884ECE65BA7964ED394182BF0DB09A4407ACDD586` |
+| **macOS Intel (x64)** | [YT-Downloader-macOS-Intel-x64.dmg](https://github.com/ftubenet/yt-downloader-releases/releases/latest/download/YT-Downloader-macOS-Intel-x64.dmg) | 40.36 MB | `E60C9555352E3A9BE685142C481FE0E3D503A33C10D68BE07DCAD9C512F8D1E3` |
+| **Android 64-bit (Most Phones)** | [YT-Downloader-Android-arm64.apk](https://github.com/ftubenet/yt-downloader-releases/releases/latest/download/YT-Downloader-Android-arm64.apk) | 63.19 MB | `B3DAA284D2BAB99AA0519672086ADDA03EFB5E2DF96994097314AC94CEF8995E` |
+| **Android 32-bit (Older Phones)** | [YT-Downloader-Android-arm32.apk](https://github.com/ftubenet/yt-downloader-releases/releases/latest/download/YT-Downloader-Android-arm32.apk) | 56.45 MB | `191815BC3CDAE63F5D18244E688CF220F0119517641A25AC5F6BA5F649C11A9E` |
 
-> **Tip:** Public ဗီဒီယိုအများစုကို Cookies မထည့်ဘဲ ဒေါင်းနိုင်သော်လည်း App ထဲမှ **In-App Browser Login** ဝင်ထားရင် ပိုကောင်းပါတယ် — 1080p/4K အမြင့်ဆုံး Quality၊ Instagram/Facebook/Douyin/Bilibili နှင့် Bot Check များ အလွယ်တကူ ကျော်နိုင်ပါသည်။ *(Netflix, Disney+, Spotify လို DRM ကာကွယ်ထားသော Paid Streaming များ မရပါ။)*
+- **Build Timestamp (MMT):** `2026-12-17 05:00:12 AM MMT (UTC+6:30)`
+- **Build Timestamp (UTC):** `2026-12-16 22:30:12 UTC`
 
----
-
-## Latest Release: `v1.1.0`
-
-| Property | Value |
-| --- | --- |
-| **File** | `YT-Downloader.exe` |
-| **Platform** | Windows 10 / 11 (64-bit Portable) |
-| **Bundled `yt-dlp`** | `2026.12.12` |
-| **File Size** | `34.43 MB (36,097,536 bytes)` |
-| **Build Timestamp (MMT)** | `2026-12-17 01:07:14 AM MMT (UTC+6:30)` |
-| **Build Timestamp (UTC)** | `2026-12-16 18:37:14 UTC` |
-| **SHA-256** | `3998C4C2250F609A035B9CCBE92609F3CA621ED565A772EA763003FBD7BC0A21` |
-| **SHA-1** | `CDA69545EE33A5EDAF959F1409676A0B40B7D43F` |
-| **MD5** | `792B5F209E9ADDBA06427DA908F1220E` |
-
-Verify checksum in PowerShell:
-```powershell
-Get-FileHash .\YT-Downloader.exe -Algorithm SHA256
-```
+> **macOS Gatekeeper Tip:** If macOS blocks the app on first open, drag `YT Downloader.app` to `Applications` and run: `xattr -cr "/Applications/YT Downloader.app"`
+> **Android Tip:** You can tap **Share → YT Downloader** directly from YouTube, TikTok, Facebook, or Instagram!
 
 > This repository hosts **public release binaries and checksums only**. Source code is maintained privately.
